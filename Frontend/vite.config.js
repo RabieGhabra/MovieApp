@@ -1,3 +1,4 @@
+
 import react from '@vitejs/plugin-react'
 import { defineConfig, createLogger } from 'vite'
 
@@ -16,6 +17,7 @@ logger.info = (msg, options) => {
 }
 
 export default defineConfig({
+  base: '/MovieApp/',
   plugins: [react()],
   customLogger: logger,
 })
