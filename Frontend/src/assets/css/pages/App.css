@@ -1,0 +1,129 @@
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background:
+    radial-gradient(ellipse at top left, #22205a 0%, transparent 38%),
+    linear-gradient(145deg, #090d20, #10152d 55%, #090d1c);
+  color: #f5f5ff;
+}
+
+/* Main */
+.main {
+  width: min(1150px, 90%);
+  margin: 0 auto;
+  padding: 55px 0 65px;
+  flex: 1;
+}
+
+/* Section Heading */
+.section-heading {
+  margin-bottom: 35px;
+}
+
+.section-label {
+  display: block;
+  margin-bottom: 12px;
+  color: #a16aff;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 3px;
+}
+
+.section-heading h2 {
+  margin: 0;
+  color: #ffffff;
+  font-size: 38px;
+  font-weight: 800;
+  letter-spacing: -1.5px;
+}
+
+.section-heading p {
+  max-width: 650px;
+  margin: 12px 0 0;
+  color: #b8bad1;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* Movies List */
+.movies-list {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+/* Status Messages */
+.status-message {
+  padding: 35px;
+  text-align: center;
+  color: #c6c4dd;
+  background: rgba(30, 35, 73, 0.7);
+  border: 1px solid rgba(161, 106, 255, 0.12);
+  border-radius: 15px;
+}
+
+.error {
+  color: #ff8585;
+}
+
+/* Loader */
+.loader {
+  width: 32px;
+  height: 32px;
+  margin: 0 auto 12px;
+  border: 3px solid rgba(161, 106, 255, 0.2);
+  border-top-color: #a16aff;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Responsive */
+@media (max-width: 650px) {
+  .main {
+    width: 92%;
+    padding: 40px 0 50px;
+  }
+
+  .section-heading {
+    margin-bottom: 28px;
+  }
+
+  .section-label {
+    font-size: 10px;
+    letter-spacing: 2.5px;
+  }
+
+  .section-heading h2 {
+    font-size: 30px;
+  }
+
+  .section-heading p {
+    font-size: 13px;
+    line-height: 1.7;
+  }
+
+  .status-message {
+    padding: 25px 15px;
+  }
+}
+
+@media (max-width: 400px) {
+  .main {
+    width: 94%;
+  }
+
+  .section-heading h2 {
+    font-size: 26px;
+  }
+
+  .section-heading p {
+    font-size: 12px;
+  }
+}

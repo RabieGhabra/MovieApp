@@ -1,0 +1,56 @@
+.movie-details-info {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  padding: 35px;
+  margin-bottom: 35px;
+  border: 1px solid rgba(255, 255, 255, .09);
+  border-radius: 22px;
+  background: rgba(255, 255, 255, .045);
+}
+
+.movie-details-label {
+  display: inline-block;
+  margin-bottom: 15px;
+  color: #a69bff;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.movie-details-info h2 {
+  margin: 0 0 18px;
+  font-size: clamp(28px, 5vw, 42px);
+  font-weight: 700;
+}
+
+.movie-description {
+  color: #c9cce0;
+}
+
+.movie-details-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px 35px;
+  margin-top: 25px;
+  color: #c9cce0;
+  font-size: 14px;
+}
+
+.movie-details-meta strong {
+  color: #fff;
+}
+
+@media (max-width: 820px) {
+  .movie-details-info {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 22px;
+  }
+
+  .movie-details-meta {
+    flex-direction: column;
+    gap: 12px;
+  }
+}

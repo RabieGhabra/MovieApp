@@ -1,0 +1,39 @@
+.back-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 13px 22px;
+    margin-bottom: 30px;
+    border: 1px solid rgba(161, 106, 255, 0.4);
+    border-radius: 12px;
+    background: linear-gradient(
+        135deg,
+        rgba(126, 76, 235, 0.2),
+        rgba(45, 38, 85, 0.6)
+    );
+    color: #e8ddff;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.back-button:hover {
+    background: linear-gradient(135deg, #8050ed, #a16aff);
+    border-color: #b99aff;
+    color: #ffffff;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 22px rgba(126, 76, 235, 0.3);
+}
+
+.back-button:active {
+    transform: scale(0.97);
+}
+
+@media (max-width: 650px) {
+    .back-button {
+        padding: 10px 12px;
+        font-size: 11px;
+    }
+}

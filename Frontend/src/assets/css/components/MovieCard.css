@@ -1,0 +1,140 @@
+.movie-card {
+  display: flex;
+  gap: 25px;
+  padding: 25px;
+  border: 1px solid rgba(151, 120, 255, 0.28);
+  border-radius: 18px;
+  background: linear-gradient(
+    120deg,
+    rgba(31, 36, 75, 0.95),
+    rgba(19, 25, 53, 0.95)
+  );
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.16);
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.movie-icon {
+  flex-shrink: 0;
+  width: 145px;
+  min-height: 175px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  border-radius: 13px;
+  background: linear-gradient(145deg, #33276d, #171e45);
+  color: #c2a5ff;
+  font-size: 80px;
+}
+
+.movie-icon span {
+  font-size: 12px;
+  color: #9e91c8;
+}
+
+.movie-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.movie-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.movie-heading h3 {
+  margin: 0;
+  font-size: 23px;
+  color: #fff;
+}
+
+.movie-description {
+  margin: 12px 0 20px;
+  color: #b9bdd5;
+  line-height: 1.7;
+}
+
+.movie-details {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid rgba(170, 158, 220, 0.2);
+}
+
+.detail-item {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #dedcf2;
+  font-size: 14px;
+}
+
+.detail-icon {
+  font-size: 17px;
+}
+
+.show-times {
+  padding-top: 18px;
+}
+
+.show-times h4 {
+  margin: 0 0 13px;
+  color: #eeeaff;
+  font-size: 14px;
+}
+
+.show-times h4 span {
+  color: #a16aff;
+  font-size: 20px;
+  margin-right: 7px;
+}
+
+.times-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+
+.time-badge {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 7px;
+  padding: 8px 13px;
+  border-radius: 20px;
+  background: rgba(139, 104, 226, 0.16);
+  border: 1px solid rgba(155, 120, 255, 0.25);
+  color: #d7c9ff;
+  font-size: 12px;
+}
+
+.no-times {
+  color: #8e91aa;
+  font-size: 13px;
+}
+
+@media (max-width: 820px) {
+  .movie-card {
+    flex-direction: column;
+    padding: 18px;
+    gap: 18px;
+  }
+
+  .movie-icon {
+    width: 100%;
+    min-height: 110px;
+    font-size: 42px;
+  }
+
+  .movie-heading h3 {
+    font-size: 19px;
+  }
+
+  .movie-details {
+    gap: 15px;
+  }
+}

@@ -1,0 +1,201 @@
+.movie-details-page {
+  --primary: #a16aff;
+  --text: #aeb3cf;
+  --border: rgba(161,106,255,.25);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.movie-details-main {
+  width: min(1100px, 90%);
+  margin: 0 auto;
+  padding: 45px 0 80px;
+  flex: 1;
+}
+
+.movie-details-showtimes {
+  padding: 35px;
+  margin-bottom: 35px;
+  border: 1px solid rgba(255, 255, 255, .09);
+  border-radius: 22px;
+  background: rgba(255, 255, 255, .045);
+}
+
+.movie-details-showtimes h3 {
+  margin: 0 0 25px;
+  font-size: 23px;
+  font-weight: 700;
+  color: #fff;
+}
+
+.movie-details-times {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+  gap: 15px;
+}
+
+.movie-details-time {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 18px;
+  border: 1px solid rgba(255, 255, 255, .12);
+  border-radius: 14px;
+  background: rgba(255, 255, 255, .04);
+  color: #f5f5ff;
+  text-align: left;
+  cursor: pointer;
+  transition: border-color .2s, background .2s;
+}
+
+.movie-details-time:hover {
+  background: rgba(255, 255, 255, .12);
+}
+
+.movie-details-time:hover,
+.movie-details-time.active {
+  border-color: #8d83ff;
+}
+
+.movie-details-time.active {
+  background: rgba(141, 131, 255, .15);
+}
+
+.time-value {
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.price-value,
+.selected-showtime p,
+.movie-details-status {
+  color: #b9bfd5;
+}
+
+.price-value,
+.selected-showtime p {
+  font-size: 14px;
+}
+
+.selected-showtime {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px 30px;
+  margin-top: 30px;
+  padding-top: 25px;
+  border-top: 1px solid rgba(255, 255, 255, .1);
+}
+
+.selected-showtime-info {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 15px 30px;
+  flex: 1;
+}
+
+.selected-showtime p {
+  margin: 0;
+}
+
+.selected-showtime strong,
+.book-now-button {
+  color: #fff;
+}
+
+.selected-showtime > .booking-container {
+  margin-left: auto;
+}
+
+.book-now-button {
+  margin-left: auto;
+  padding: 13px 30px;
+  border: none;
+  border-radius: 10px;
+  background: #8d83ff;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: opacity .2s;
+}
+
+.book-now-button:hover {
+  opacity: .85;
+}
+
+.movie-details-status {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.movie-details-status.error {
+  color: #ff8585;
+}
+
+.movie-details-status .loader {
+  width: 35px;
+  height: 35px;
+  margin: 0 auto 15px;
+  border: 3px solid rgba(255, 255, 255, .15);
+  border-top-color: #8d83ff;
+  border-radius: 50%;
+  animation: movie-details-spin .8s linear infinite;
+}
+
+.available-heading {
+  margin-top: 25px;
+  margin-bottom: 20px;
+}
+
+.date-card,
+.showtime-item {
+  border: 1px solid var(--border);
+  background: var(--bg-light);
+}
+
+.date-card:hover:not(.active) {
+  border-color: #a16aff !important;
+  background: rgba(126, 76, 235, .4) !important;
+}
+
+.selected-showtime > .booking-container:has(.booking-form),
+.selected-showtime > .booking-container:has(.booking-existing),
+.selected-showtime > .booking-container:has(.booking-success) {
+  flex: 0 0 100%;
+  width: 100%;
+}
+
+.selected-showtime > .booking-container .booking-form,
+.selected-showtime > .booking-container .booking-success {
+  width: 100%;
+}
+
+@keyframes movie-details-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (max-width: 820px) {
+  .movie-details-main {
+    padding: 30px 0 55px;
+  }
+
+  .movie-details-showtimes {
+    padding: 22px;
+  }
+
+  .selected-showtime {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .book-now-button {
+    width: 100%;
+    margin-left: 0;
+  }
+}

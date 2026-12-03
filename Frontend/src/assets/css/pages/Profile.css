@@ -1,0 +1,112 @@
+/* Profile Page */
+
+.profile-container {
+    width: min(650px, 92%);
+    margin: 50px auto;
+    padding: 35px;
+    background: rgba(19, 23, 49, 0.95);
+    border: 1px solid rgba(161, 106, 255, 0.2);
+    border-radius: 18px;
+    box-shadow: 0 15px 45px rgba(0, 0, 0, 0.25);
+}
+
+/* Profile Header */
+
+.profile-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 12px;
+}
+
+.profile-header h2 {
+    color: #ffffff;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.profile-header-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.profile-header-actions button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 11px 20px;
+    border: 1px solid rgba(161, 106, 255, 0.4);
+    border-radius: 12px;
+    background: linear-gradient(
+        135deg,
+        rgba(126, 76, 235, 0.2),
+        rgba(45, 38, 85, 0.6)
+    );
+    color: #e8ddff;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.profile-header-actions button:hover {
+    background: linear-gradient(135deg, #8050ed, #a16aff);
+    border-color: #b99aff;
+    color: #ffffff;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 22px rgba(126, 76, 235, 0.3);
+}
+
+.profile-header-actions button:active {
+    transform: scale(0.97);
+}
+
+.profile-container > .auth-description {
+    margin-top: 12px;
+    margin-bottom: 25px;
+}
+
+/* Profile Sections */
+
+.profile-section {
+    margin-top: 35px;
+}
+
+.profile-section > h3 {
+    color: #ffffff;
+    font-size: 21px;
+    margin-bottom: 20px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid rgba(161, 106, 255, 0.2);
+}
+
+/* Responsive */
+
+@media (max-width: 500px) {
+    .profile-header {
+        align-items: flex-start;
+    }
+
+    .profile-header-actions {
+        width: 100%;
+    }
+
+    .profile-header-actions button {
+        flex: 1;
+        padding: 10px 12px;
+    }
+
+    .profile-container {
+        padding: 22px 18px;
+        margin: 30px auto;
+    }
+
+    .profile-header h2 {
+        font-size: 25px;
+    }
+}

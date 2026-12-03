@@ -1,0 +1,253 @@
+/* Booking Form */
+
+.booking-form,
+.booking-existing,
+.booking-success {
+    margin-top: 25px;
+    padding: 24px;
+    border: 1px solid rgba(161, 106, 255, .25);
+    border-radius: 12px;
+    background: rgba(126, 76, 235, .08);
+}
+
+.booking-form h3,
+.booking-existing h3,
+.booking-success h3 {
+    margin: 0 0 20px;
+    color: #fff;
+}
+
+.booking-field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 16px;
+}
+
+.booking-field label {
+    color: #aeb3cf;
+}
+
+.booking-field input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid rgba(161, 106, 255, .3);
+    border-radius: 7px;
+    background: #171329;
+    color: #fff;
+    outline: none;
+}
+
+.booking-field input:focus {
+    border-color: #a16aff;
+}
+
+.booking-total {
+    display: flex;
+    justify-content: space-between;
+    margin: 20px 0;
+    color: #fff;
+}
+
+.booking-error {
+    color: #ff7777;
+    margin: 12px 0;
+}
+
+.booking-existing p,
+.booking-success p {
+    color: #aeb3cf;
+    margin: 10px 0;
+}
+
+.booking-existing strong,
+.booking-success strong {
+    color: #fff;
+}
+
+/* Booking Buttons */
+
+.booking-cancel-button {
+    padding: 10px 20px;
+    border: 1px solid rgba(161, 106, 255, .4);
+    border-radius: 7px;
+    background: rgba(161, 106, 255, .25);
+    color: #fff;
+    cursor: pointer;
+}
+
+.booking-access-actions .booking-cancel-button:hover {
+    border-color: rgba(161, 106, 255, .7);
+    background: rgba(126, 76, 235, .2);
+}
+
+.booking-form button:disabled {
+    opacity: .6;
+    cursor: not-allowed;
+}
+
+.book-now-button {
+    margin-bottom: 15px;
+}
+
+/* Ticket Counter */
+
+.ticket-counter {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.ticket-counter button {
+    width: 38px;
+    height: 38px;
+    border: 1px solid rgba(161, 106, 255, .4);
+    border-radius: 7px;
+    background: rgba(126, 76, 235, .15);
+    color: #fff;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.ticket-counter button:hover {
+    background: #8d83ff;
+}
+
+.ticket-counter input {
+    width: 65px;
+    text-align: center;
+    appearance: textfield;
+    -moz-appearance: textfield;
+}
+
+.ticket-counter input::-webkit-inner-spin-button,
+.ticket-counter input::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+.ticket-counter button:disabled {
+    opacity: .35;
+    cursor: not-allowed;
+}
+
+/* Booking Details */
+
+.booking-success-details {
+    display: grid;
+    gap: 14px;
+    margin: 20px 0;
+}
+
+.booking-existing-details {
+    display: grid;
+    gap: 14px;
+}
+
+.booking-additional-field {
+    margin-top: 30px;
+}
+
+.booking-max-tickets {
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+/* Booking Access Message */
+
+.booking-access {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+    gap: 25px;
+}
+
+.booking-access p {
+    color: #aeb3cf;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+}
+
+.booking-access-actions {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 0;
+}
+
+.booking-access-actions a {
+    display: inline-block;
+    text-decoration: none;
+    text-align: center;
+    margin: 0;
+}
+
+/* Login Actions */
+
+.booking-login-actions {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.booking-login-links {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.booking-login-links .booking-cancel-button {
+    white-space: nowrap;
+}
+
+.booking-or {
+    color: #a16aff;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-align: center;
+}
+
+/* Small Screens */
+
+@media (max-width: 480px) {
+    .booking-login-actions {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        width: 100%;
+        gap: 10px;
+        box-sizing: border-box;
+    }
+
+    .booking-login-links {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        width: 100%;
+        gap: 10px;
+    }
+
+    .booking-login-links a {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+        min-height: 42px;
+        box-sizing: border-box;
+        white-space: nowrap;
+    }
+
+    .booking-login-actions > button {
+        align-self: flex-start;
+        margin: 15px 0 0;
+    }
+}

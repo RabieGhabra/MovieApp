@@ -1,0 +1,25 @@
+# Frontend
+Frontend/node_modules/
+Frontend/dist/
+Frontend/build/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Backend build files
+Backend/bin/
+Backend/obj/
+
+# Backend configuration files (may contain secrets)
+Backend/appsettings.json
+Backend/appsettings.Development.json
+
+# IDE and editor files
+.vs/
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db

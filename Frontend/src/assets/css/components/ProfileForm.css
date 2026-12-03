@@ -1,0 +1,78 @@
+/* Personal Information */
+
+.profile-info {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+}
+
+.profile-info-item {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 17px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.profile-info-item span {
+    color: #a7a7bd;
+    font-size: 13px;
+}
+
+.profile-info-item strong {
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 600;
+    overflow-wrap: anywhere;
+}
+
+/* Profile Actions */
+
+.profile-edit {
+    margin-top: 22px;
+}
+
+.profile-actions {
+    display: flex;
+    gap: 12px;
+    margin-top: 10px;
+}
+
+.profile-actions .auth-button {
+    flex: 1;
+    margin-top: 0;
+}
+
+.profile-cancel {
+    flex: 1;
+    padding: 13px;
+    border: 1px solid rgba(161, 106, 255, .4);
+    border-radius: 8px;
+    background: rgba(161, 106, 255, .25);
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.profile-cancel:hover {
+    border-color: rgba(161, 106, 255, .7);
+    background: rgba(126, 76, 235, .2);
+}
+
+.profile-cancel:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+@media (max-width: 500px) {
+    .profile-actions {
+        flex-direction: column;
+    }
+
+    .profile-actions .auth-button {
+        flex: none;
+        width: 100%;
+    }
+}

@@ -1,0 +1,176 @@
+.header {
+  position: relative;
+  overflow: hidden;
+  padding: 35px 8%;
+  background:
+    linear-gradient(90deg, rgba(10, 13, 38, 0.98), rgba(15, 17, 48, 0.85)),
+    radial-gradient(circle at 80% 20%, #7542d8, transparent 40%);
+  border-bottom: 1px solid rgba(157, 116, 255, 0.2);
+}
+
+.header::after {
+  content: "🎞";
+  position: absolute;
+  right: 9%;
+  top: 50%;
+  font-size: 150px;
+  opacity: 0.08;
+  transform: translateY(-50%) rotate(-12deg);
+  pointer-events: none;
+}
+
+.header-content {
+  width: min(1150px, 90%);
+  margin: 0 auto;
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+/* Brand */
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-shrink: 0;
+}
+
+.brand-icon {
+  font-size: 48px;
+}
+
+.brand h1 {
+  margin: 0;
+  color: #ffffff;
+  font-size: 38px;
+  font-weight: 800;
+  letter-spacing: -1.5px;
+}
+
+.brand h1 span {
+  color: #a16aff;
+}
+
+/* Navigation */
+.main-nav {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  margin-left: auto;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.main-nav a,
+.main-nav button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 13px 22px;
+  border: 1px solid rgba(161, 106, 255, 0.4);
+  border-radius: 12px;
+  background: linear-gradient(
+    135deg,
+    rgba(126, 76, 235, 0.2),
+    rgba(45, 38, 85, 0.6)
+  );
+  color: #e8ddff;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+  white-space: nowrap;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.main-nav button {
+  cursor: pointer;
+}
+
+.main-nav a::before {
+  font-size: 17px;
+}
+
+.main-nav a:hover,
+.main-nav button:hover {
+  background: linear-gradient(135deg, #8050ed, #a16aff);
+  border-color: #b99aff;
+  color: #ffffff;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 22px rgba(126, 76, 235, 0.3);
+}
+
+.main-nav a:active,
+.main-nav button:active {
+  transform: scale(0.97);
+}
+
+/* Responsive */
+@media (max-width: 650px) {
+  .header {
+    padding: 25px 0;
+  }
+
+  .header-content {
+    width: 92%;
+    gap: 15px;
+  }
+
+  .brand {
+    gap: 8px;
+  }
+
+  .brand h1 {
+    font-size: 27px;
+    letter-spacing: -1px;
+  }
+
+  .brand-icon {
+    font-size: 34px;
+  }
+
+  .main-nav {
+    margin-left: 0;
+    justify-content: flex-start;
+    gap: 8px;
+  }
+
+  .main-nav a,
+  .main-nav button {
+    padding: 10px 12px;
+    font-size: 11px;
+  }
+
+  .main-nav a::before {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 400px) {
+  .header-content {
+    width: 94%;
+    gap: 12px;
+  }
+
+  .brand h1 {
+    font-size: 22px;
+  }
+
+  .brand-icon {
+    font-size: 27px;
+  }
+
+  .main-nav {
+    gap: 6px;
+  }
+
+  .main-nav a,
+  .main-nav button {
+    padding: 9px 8px;
+    font-size: 10px;
+  }
+}
