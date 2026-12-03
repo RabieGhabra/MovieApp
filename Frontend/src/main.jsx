@@ -7,7 +7,7 @@ import './assets/css/index.css';
 
 ReactDOM.createRoot(document.getElementById('root')).render(
   <React.StrictMode>
-    <BrowserRouter>
+    <BrowserRouter basename="/MovieApp">
       <AuthProvider>
         <App />
       </AuthProvider>
