@@ -1,6 +1,8 @@
 import { useState } from "react";
 
-const API_URL = "http://localhost:5155/api/bookings";
+const API_URL = import.meta.env.DEV
+    ? "http://localhost:5155/api/bookings"
+    : "https://movieapp-api.runasp.net/api/bookings";
 const MAX_TICKETS = 10;
 
 async function getResponse(res) {

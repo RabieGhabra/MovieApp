@@ -1,6 +1,8 @@
 import { useEffect, useState } from "react";
 
-const API_URL = "http://localhost:5155/api/movies/by-date";
+const API_URL = import.meta.env.DEV
+  ? "http://localhost:5155/api/movies/by-date"
+  : "https://movieapp-api.runasp.net/api/movies/by-date";
 
 function getLocalDate(date) {
   const year = date.getFullYear();

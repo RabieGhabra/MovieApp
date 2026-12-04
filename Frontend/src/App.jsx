@@ -26,7 +26,9 @@ function App() {
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState('');
 
-  const API_URL = 'http://localhost:5155/api/movies';
+  const API_URL = import.meta.env.DEV
+  ? 'http://localhost:5155/api/movies'
+  : 'https://movieapp-api.runasp.net/api/movies';
 
   useEffect(() => {
     const fetchMovies = async () => {
@@ -54,7 +56,7 @@ function App() {
     };
 
     fetchMovies();
-  }, [pageNumber]);
+  }, [pageNumber, API_URL]);
 
   return (
     <Routes>

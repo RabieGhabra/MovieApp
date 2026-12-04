@@ -1,6 +1,8 @@
 import { useEffect, useState } from "react";
 
-const API_URL = "http://localhost:5155/api/movies";
+const API_URL = import.meta.env.DEV
+  ? "http://localhost:5155/api/movies"
+  : "https://movieapp-api.runasp.net/api/movies";
 
 const PENDING_BOOKING_KEY = "movieAppPendingBooking";
 const PENDING_BOOKING_MAX_AGE = 30 * 60 * 1000;

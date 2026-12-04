@@ -2,7 +2,9 @@ import { useState } from "react";
 import { useNavigate, useLocation } from "react-router-dom";
 import { useAuth } from "../context/useAuth";
 
-const API_URL = "http://localhost:5155/api";
+const API_URL = import.meta.env.DEV
+  ? "http://localhost:5155/api"
+  : "https://movieapp-api.runasp.net/api";
 
 const emailPattern =
     /^[A-Za-z0-9.!#$%&'*+/=?^_`{|}~-]+@[A-Za-z0-9](?:[A-Za-z0-9-]{0,61}[A-Za-z0-9])?(?:\.[A-Za-z]{2,})+$/;

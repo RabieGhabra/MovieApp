@@ -6,7 +6,9 @@ import {
     clearPendingBooking,
 } from "../utils/pendingBookingStorage";
 
-const API_URL = "http://localhost:5155/api";
+const API_URL = import.meta.env.DEV
+    ? "http://localhost:5155/api"
+    : "https://movieapp-api.runasp.net/api";
 
 export function useProfile() {
     const { token, logout } = useAuth();

@@ -1,6 +1,8 @@
 import { useState } from 'react';
 
-const API_URL = 'http://localhost:5155/api/auth/profile';
+const API_URL = import.meta.env.DEV
+  ? 'http://localhost:5155/api/auth/profile'
+  : 'https://movieapp-api.runasp.net/api/auth/profile';
 
 export default function useBookingAccess(token) {
   const [accessRequired, setAccessRequired] = useState('');
