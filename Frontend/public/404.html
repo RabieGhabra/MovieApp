@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Redirecting...</title>
+    <script>
+      const base = "/MovieApp";
+      const path = window.location.pathname;
+      const route = path.startsWith(base)
+        ? path.slice(base.length)
+        : path;
+
+      sessionStorage.setItem("redirect", route);
+      window.location.replace(base + "/");
+    </script>
+  </head>
+  <body></body>
+</html>
