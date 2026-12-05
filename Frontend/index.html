@@ -9,12 +9,15 @@
     <title>MovieApp</title>
 
     <script>
-      const params = new URLSearchParams(window.location.search);
-      const redirect = params.get("redirect");
+      const redirect = sessionStorage.getItem("redirect");
 
       if (redirect !== null) {
-        const target = "/MovieApp" + redirect;
-        window.history.replaceState(null, "", target);
+        sessionStorage.removeItem("redirect");
+        window.history.replaceState(
+          null,
+          "",
+          "/MovieApp" + redirect
+        );
       }
     </script>
   </head>
@@ -23,5 +26,3 @@
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>
-
-
